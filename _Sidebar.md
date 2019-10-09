@@ -5,4 +5,5 @@
 * [ロボット](ロボット)
 
 ## マニュアル
+* [ArduinoIDEの設定](ArduinoIDE)
 * [Dynamixelの状態確認](Dynamixel)
