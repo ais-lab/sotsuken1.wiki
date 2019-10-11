@@ -6,6 +6,16 @@
 
 #### 2. OpenCMパッケージのインストール
 
- 
+ `ファイル`>`環境設定`を選択し，**追加のボードマネージャURL** に以下のurlを追加する．
 
+ https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCM9.04/master/arduino/opencm_release/package_opencm9.04_index.json
+
+ <div align="center">
+ <img src="https://github.com/ais-lab/sotsuken1/wiki/images/01.png" width="px" />
+ </div>
+
+ <div align="center">
+ <img src="https://github.com/ais-lab/sotsuken1/wiki/images/02.png" width="px" />
+ </div>
+ 
 #### 3. Dynamixelライブラリのインストール
