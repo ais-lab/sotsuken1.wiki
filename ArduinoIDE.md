@@ -17,5 +17,34 @@
  <div align="center">
  <img src="https://github.com/ais-lab/sotsuken1/wiki/images/02.png" width="px" />
  </div>
- 
+
+
+  `ツール` > `ボード` > `ボードマネージャ`を選択する．
+
+  <div align="center">
+  <img src="https://github.com/ais-lab/sotsuken1/wiki/images/03.png" width="px" />
+  </div>
+
+  ボードマネージャで OpenCM を検索して，**OpenCM9.04 by ROBOTIS** をインストールする．
+
+  <div align="center">
+  <img src="https://github.com/ais-lab/sotsuken1/wiki/images/05.png" width="px" />
+  </div>
+
+  インストール後に `ツール` > `ボード` > `OpenCM9.04 Board` を選択する．
+
+  <div align="center">
+  <img src="https://github.com/ais-lab/sotsuken1/wiki/images/05.png" width="px" />
+  </div>
+
 #### 3. Dynamixelライブラリのインストール
+
+ `スケッチ` > `ライブラリをインスクルード` > `ライブラリを管理` を選択してライブラリマネージャを開き，dynamixel2arduinoと検索し **Dynamixel2Arduino by ROBOTIS** をインストールする．
+ 
+<div align="center">
+<img src="https://github.com/ais-lab/sotsuken1/wiki/images/07.png" width="px" />
+</div>
+
+<div align="center">
+<img src="https://github.com/ais-lab/sotsuken1/wiki/images/08.png" width="px" />
+</div>
