@@ -6,8 +6,14 @@
 <img src="https://github.com/ais-lab/sotsuken1/wiki/images/Dynamixel_sketch.png" width="px" />
 </div>
 
-#### 2. Dynamixelの *ID* , *baudrate* , *port* を書き換えて
+#### 2. Dynamixelの *ID* , *baudrate* , *port* を書き換えて書き込む．
 
 <div align="center">
 <img src="https://github.com/ais-lab/sotsuken1/wiki/images/sketch02.png" width="px" />
+</div>
+
+#### 3. 書き込みが終了したらシリアルモニタを開けて，`Enter`キーを入力する．
+
+<div align="center">
+<img src="https://github.com/ais-lab/sotsuken1/wiki/images/sketch03.png" width="px" />
 </div>
