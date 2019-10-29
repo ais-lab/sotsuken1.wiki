@@ -6,4 +6,5 @@
 
 ## マニュアル
 * [ArduinoIDEの設定](ArduinoIDE)
-* [Dynamixelの状態確認](Dynamixel)
+* [Dynamixelを動作させる](Arduino_Dynamixel)
+<!-- * [Dynamixelの状態確認](Dynamixel) -->
