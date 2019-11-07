@@ -8,4 +8,3 @@
 * [ArduinoIDEの設定](ArduinoIDE)
 * [Dynamixelを動作させる](Arduino_Dynamixel)
 <!-- * [Dynamixelの状態確認](Dynamixel) -->
-* Python復習ページ
