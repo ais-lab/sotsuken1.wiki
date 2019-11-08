@@ -1,5 +1,6 @@
 Pythonの使い方を忘れている場合は課題に取り組む前にこのページの教材で復習してください．
 * [Pythonの初歩](https://drive.google.com/file/d/1ApM-W-hvSnOjNKwrHYWZxm5-s3Zy4DrR/view) (P.20~P.31)
+* [C言語系プログラマのためのPython入門](https://qiita.com/shiracamus/items/fd35c685e9679323471f) 
 
 ## 練習問題1
 for文を使って0~9までの整数を一つづつ表示する
