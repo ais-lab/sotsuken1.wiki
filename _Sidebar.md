@@ -8,3 +8,6 @@
 * [ArduinoIDEの設定](ArduinoIDE)
 * [Dynamixelを動作させる](Arduino_Dynamixel)
 <!-- * [Dynamixelの状態確認](Dynamixel) -->
+
+## 復習
+* [Python復習](https://github.com/ais-lab/sotsuken1/wiki/Python%E5%BE%A9%E7%BF%92)
