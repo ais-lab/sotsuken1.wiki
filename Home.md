@@ -11,7 +11,7 @@
 #### スケジュール
 
 <div align="center">
-<img src="https://github.com/ais-lab/sotsuken1/wiki/images/schedule.png" width="px" />
+<img src="https://github.com/ais-lab/sotsuken1/wiki/images/fixed_schedule.png" width="px" />
 </div>
 
 #### 諸注意
