@@ -1,5 +1,10 @@
 ### 卒業研究1の概要
 
+#### 臨時TAシフト
+<div align="center">
+<img src="https://github.com/ais-lab/sotsuken1/wiki/images/ta_shift.png" width="px" />
+</div>
+
 #### スケジュール
 
 <div align="center">
