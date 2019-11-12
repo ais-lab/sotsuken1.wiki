@@ -1,8 +1,9 @@
-Pythonの使い方を忘れている場合は課題に取り組む前にこのページの教材で復習してください．
+Pythonの使い方を忘れている場合は課題に取り組む前にこれらのページの教材や教科書などで復習してください．
 
-* [C言語プログラマのためのPython学習①](https://ishitsubute.com/2019/11/11/programming-2/) 
 * [C言語系プログラマのためのPython入門](https://qiita.com/shiracamus/items/fd35c685e9679323471f) 
 * [Pythonの初歩](https://drive.google.com/file/d/1ApM-W-hvSnOjNKwrHYWZxm5-s3Zy4DrR/view) (P.20~P.31)
+* [C言語プログラマのためのPython学習①](https://ishitsubute.com/2019/11/11/programming-2/) 
+* [C言語プログラマのためのPython学習②](https://ishitsubute.com/2019/11/12/programming-3/) 
 
 ## 練習問題1
 for文を使って0~9までの整数を一つづつ表示する
