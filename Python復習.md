@@ -4,6 +4,7 @@ Pythonの使い方を忘れている場合は課題に取り組む前にこれ�
 * [Pythonの初歩](https://drive.google.com/file/d/1ApM-W-hvSnOjNKwrHYWZxm5-s3Zy4DrR/view) (P.20~P.31)
 * [C言語プログラマのためのPython学習①](https://ishitsubute.com/2019/11/11/programming-2/) 
 * [C言語プログラマのためのPython学習②](https://ishitsubute.com/2019/11/12/programming-3/) 
+* [C言語プログラマのためのPython学習③](https://ishitsubute.com/2019/11/12/programming-4/) 
 
 ## 練習問題1
 for文を使って0~9までの整数を一つづつ表示する
