@@ -1,5 +1,5 @@
 ### 卒業研究1の概要
-
+<!--
 #### 臨時TAシフト
 11月19日（火）の自由課題報告に向けて，李研の院生が授業時間外に学術共同フロンティアの教室で指導します．
 
@@ -7,7 +7,7 @@
 <div align="center">
 <img src="https://github.com/ais-lab/sotsuken1/wiki/images/ta_shift.png" width="px" />
 </div>
-
+-->
 #### スケジュール
 
 <div align="center">
