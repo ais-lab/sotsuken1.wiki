@@ -7,6 +7,7 @@
 ## マニュアル
 * [ArduinoIDEの設定](ArduinoIDE)
 * [Dynamixelを動作させる](Arduino_Dynamixel)
+* [センサを使用する](Arduino Sensor)
 <!-- * [Dynamixelの状態確認](Dynamixel) -->
 
 ## 復習

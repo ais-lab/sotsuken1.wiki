@@ -1,0 +1,7 @@
+### 1. センサをOpenCMに繋げる
+
+OpenCMのピンに[このページ](http://emanual.robotis.com/docs/en/parts/controller/opencm904/)を参考にしながらセンサを挿してください。特にグレーのコードがUSBポートの向きになるように注意してください。
+
+
+### 2. 動作確認を行う
+ArduinoIDEの `ファイル` > `スケッチ例` > `OpenCM9.04` > `06_Sensors` からセンサに適したスケッチ例を開いてください。
