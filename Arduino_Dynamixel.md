@@ -6,7 +6,9 @@
 <img src="https://github.com/ais-lab/sotsuken1/wiki/images/Dynamixel_sketch.png" width="px" />
 </div>
 
-#### 2. Dynamixelの *ID* , *baudrate* , *port* を書き換えて書き込む．
+#### 2. Dynamixelの *ID* , *BAUDRATE* , *DEVICE_NAME* を書き換えて書き込む．
+
+> 授業内ではOpenCMの拡張ボードを使用するため DEVICE_NAME は "3" にしてください。
 
 <div align="center">
 <img src="https://github.com/ais-lab/sotsuken1/wiki/images/sketch02.png" width="px" />
