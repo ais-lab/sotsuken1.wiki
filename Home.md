@@ -14,7 +14,7 @@
 <img width="422" alt="sotsuken12020schedule" src="https://user-images.githubusercontent.com/45963431/95449135-4ced4400-099f-11eb-8bfb-7b8b33e65015.png">
 </div>
 
-#### 諸注意
+#### 学術共同フロンティアの使い方と諸注意
 - この部屋はB3用なので基本自由に使っていいです(ご飯，寝泊り)
 - ただ，他の実験器具も置いてあるので，そこは触らないこと
 - 火の取り扱いに十分注意
